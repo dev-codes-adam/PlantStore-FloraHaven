@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flora Haven | Home</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌱</text></svg>">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+     <main>
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <b><a class="navbar-brand" href="index.html">Flora Haven 🌱</a></b>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <b><a class="nav-link active" href="index.html">Home</a></b>  
+                    </li>
+                    <li class="nav-item">
+                        <b><a class="nav-link" href="products.html">Products</a></b>  
+                    </li>
+                    <li class="nav-item">
+                        <b><a class="nav-link" href="about.html">About Us</a></b>  
+                    </li>
+                    <li class="nav-item">
+                       <b><a class="nav-link" href="contact.html">Contact Us</a></b>  
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section">
+        <div class="hero-content container">
+            <h1 class="display-3 text-white mb-4 fw-bold">Grow Beauty in Every Corner</h1>
+            <p class="lead text-white mb-5 fs-4">Discover a curated range of indoor and outdoor plants designed to bring nature into your everyday living.</p>
+            <a href="products.html" class="btn btn-primary btn-lg px-5 py-3 shadow">Shop Our Collection</a>
+        </div>
+    </section>
+
+    <div class="container my-5 text-center">
+        <div class="p-4 bg-white rounded-4 shadow-sm border border-success">
+            <h4 class="mb-2 text-success">Current Date & Time</h4>
+            <span id="live-clock" class="fs-5">Loading...</span>
+        </div>
+    </div>
+
+    <section class="container my-5">
+        <h2 class="text-center mb-5">Featured Plants</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFAPgmmzXltzjsnZGICcQ-QQ18UiW6QA8Yug&s" class="card-img-top" alt="Snake Plant">
+                    <div class="card-body text-center">
+                        <h3 class="card-title h4">Snake Plant</h3>
+                        <p class="text-muted mb-3">$10</p>
+                        <a href="products.html" class="btn btn-outline-success px-4">View Details</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="https://cdn.mos.cms.futurecdn.net/YiBBPHgXQRt3gJ4PZ9yWxG.jpg" class="card-img-top" alt="Money Plant">
+                    <div class="card-body text-center">
+                        <h3 class="card-title h4">Money Plant</h3>
+                        <p class="text-muted mb-3">$30</p>
+                        <a href="products.html" class="btn btn-outline-success px-4">View Details</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="https://i0.wp.com/www.gardening4joy.com/wp-content/uploads/2021/01/Caring-for-spider-plants-Main.jpg?fit=1200%2C1004&ssl=1" class="card-img-top" alt="Spider Plant">
+                    <div class="card-body text-center">
+                        <h3 class="card-title h4">Spider Plant</h3>
+                        <p class="text-muted mb-3">$12</p>
+                        <a href="products.html" class="btn btn-outline-success px-4">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collapsible Membership Section -->
+    <section class="container my-5 text-center">
+        <div class="p-5 bg-success-subtle rounded-4 shadow-sm">
+            <h2 class="mb-4">Become a Flora Haven Member</h2>
+            <p class="mb-4 fs-5">Join our community and get exclusive tips, early access, and discounts.</p>
+            <button id="toggle-membership" class="btn btn-success btn-lg px-5 shadow-sm">Show Membership Benefits</button>
+            
+            <div id="membership-content">
+                <div class="row mt-5">
+                    <div class="col-md-4 mb-4">
+                        <div class="p-4 bg-white rounded-3 shadow-sm h-100">
+                            <h4 class="text-success fw-bold">Seedling Tier</h4>
+                            <hr class="my-3">
+                            <p>10% off your first 3 purchases. Monthly plant care newsletter.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="p-4 bg-white rounded-3 shadow-sm h-100 border border-success">
+                            <h4 class="text-success fw-bold">Sapling Tier</h4>
+                            <hr class="my-3">
+                            <p>15% off all orders. Free shipping on orders over $50. Priority support.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="p-4 bg-white rounded-3 shadow-sm h-100">
+                            <h4 class="text-success fw-bold">Oak Tier</h4>
+                            <hr class="my-3">
+                            <p>25% off everything. VIP plant consultation sessions and rare plant early access.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose-us py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">Why Choose Flora Haven?</h2>
+            <div class="row g-4">
+                <div class="col-md-3 text-center">
+                    <div class="benefit-card p-4 h-100">
+                        <i class="bi bi-truck fs-1 text-success mb-3"></i>
+                        <h4>Fast Delivery</h4>
+                        <p class="text-muted">Safe and speedy delivery to your doorstep within 48 hours.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 text-center">
+                    <div class="benefit-card p-4 h-100">
+                        <i class="bi bi-heart fs-1 text-success mb-3"></i>
+                        <h4>Healthy Plants</h4>
+                        <p class="text-muted">Every plant is carefully nurtured and quality-checked.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 text-center">
+                    <div class="benefit-card p-4 h-100">
+                        <i class="bi bi-shield-check fs-1 text-success mb-3"></i>
+                        <h4>Expert Support</h4>
+                        <p class="text-muted">Our plant experts are here to help you grow your green thumb.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 text-center">
+                    <div class="benefit-card p-4 h-100">
+                        <i class="bi bi-recycle fs-1 text-success mb-3"></i>
+                        <h4>Eco-Friendly</h4>
+                        <p class="text-muted">We use sustainable packaging to protect our planet.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">What Our Customers Say</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="testimonial-card p-4 shadow-sm rounded-4 bg-white border-top border-success border-4 h-100">
+                        <div class="mb-3 text-warning">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="fst-italic mb-4">"The Monstera I received was so healthy and beautiful! It's now the centerpiece of my living room. Highly recommend Flora Have!"</p>
+                        <div class="mt-auto d-flex align-items-center">
+                            <img src="https://t4.ftcdn.net/jpg/03/83/25/83/360_F_383258331_D8imaEMl8Q3lf7EKU2Pi78Cn0R7KkW9o.jpg" class="rounded-circle me-3" width="50" height="50" alt="Metsuha">
+                            <div>
+                                <h5 class="mb-0">Metsuha</h5>
+                                <small class="text-muted">Plant Enthusiast</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial-card p-4 shadow-sm rounded-4 bg-white border-top border-success border-4 h-100">
+                        <div class="mb-3 text-warning">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-half"></i>
+                        </div>
+                        <p class="fst-italic mb-4">"Excellent customer service. They helped me choose the right low-light plants for my office. Great experience!"</p>
+                        <div class="mt-auto d-flex align-items-center">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLdubB42qpbC6GYxerawTWH63yAznI7s9koMkcEI_fFX2aAwHhdvBHBZE&s" class="rounded-circle me-3" width="50" height="50" alt="Michael R.">
+                            <div>
+                                <h5 class="mb-0">Alex</h5>
+                                <small class="text-muted">Home Decorator</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial-card p-4 shadow-sm rounded-4 bg-white border-top border-success border-4 h-100">
+                        <div class="mb-3 text-warning">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="fst-italic mb-4">"Shipping was super fast and the packaging was completely plastic-free. I love supporting eco-friendly businesses like this."</p>
+                        <div class="mt-auto d-flex align-items-center">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUoQ9lgdcQ00Z2gfaWNCjCFy8354wZnm6iJQ&s" class="rounded-circle me-3" width="50" height="50" alt="Noah">
+                            <div>
+                                <h5 class="mb-0">Noah</h5>
+                                <small class="text-muted">Sustainability Advocate</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h3 class="text-white">Flora Haven 🌱</h3>
+                    <p>Your local plant partner since 2024. We believe everyone deserves a little green in their life.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h3 class="text-white">Quick Links</h3>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white text-decoration-none">Home</a></li>
+                        <li><a href="products.html" class="text-white text-decoration-none">Products</a></li>
+                        <li><a href="about.html" class="text-white text-decoration-none">About Us</a></li>
+                        <li><a href="contact.html" class="text-white text-decoration-none">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h3 class="text-white">Contact Info</h3>
+                    <p>123 Jungle Road, Flora City</p>
+                    <p>Phone: (555) 123-GREEN</p>
+                    <p>Email: hello@florahaven.com</p>
+                </div>
+            </div>
+            <hr class="my-4 bg-white">
+            <p class="text-center mb-0">&copy; 2026 Flora Haven Online Plant Store. All rights reserved.</p>
+        </div>
+    </footer>
+</main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
